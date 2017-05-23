@@ -1,1 +1,1 @@
-[home](https://github.com/shuriu/ember-do-forms/wiki)
+[Wiki Home 🔼](https://github.com/shuriu/ember-do-forms/wiki)
